@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0284c7">
+  <title>Vodiy Med — Zamonaviy shifoxona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=medtech-20261203">
+</head>
+<body>
+  <!-- Yuqori navigatsiya -->
+  <header class="header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" data-view="home" aria-label="Vodiy Med bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">VM</span>
+        <span><strong>Vodiy</strong> Med</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Asosiy menyu">
+        <a href="#home" class="nav-link active" data-view="home">Bosh sahifa</a>
+        <a href="#services" class="nav-link" data-scroll="services">Xizmatlar</a>
+        <a href="#appointment" class="nav-link" data-scroll="appointment">Yozilish</a>
+        <button class="nav-link nav-button" type="button" data-view="doctor-login">Shifokor</button>
+        <button class="nav-link nav-button" type="button" data-view="admin-login">Boshqaruv</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Tungi rejim">
+          <span class="theme-sun" aria-hidden="true">☀</span>
+          <span class="theme-knob" aria-hidden="true"></span>
+          <span class="theme-moon" aria-hidden="true">☾</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menyu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bemorlar bosh sahifasi -->
+    <section class="view active" id="homeView">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">24/7 ishonchli tibbiy yordam</span>
+            <h1>Sog‘ligingiz — bizning <span>bosh e’tiborimiz</span></h1>
+            <p>Vodiy Med shifoxonasida zamonaviy diagnostika, tajribali mutaxassislar va qulay onlayn yozilish birlashtirilgan.</p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" type="button" data-scroll="appointment">Qabulga yozilish</button>
+              <button class="btn btn-outline" type="button" data-scroll="services">Xizmatlarni ko‘rish</button>
+            </div>
+            <div class="trust-row">
+              <div><strong>25+</strong><span>Mutaxassis</span></div>
+              <div><strong>12 yil</strong><span>Tibbiy tajriba</span></div>
+              <div><strong>15k+</strong><span>Quvaygan bemor</span></div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="Tibbiyot rasmi">
+            <div class="hero-card">
+              <span class="pulse-icon">♥</span>
+              <div><strong>Qabulga tayyor</strong><small>Bugungi qabul: 09:00–18:00</small></div>
+            </div>
+            <div class="doctor-illustration">
+              <span class="cross c1">+</span><span class="cross c2">+</span>
+              <div class="doctor-head"></div>
+              <div class="doctor-body">+</div>
+            </div>
+            <div class="floating-stat"><strong>98%</strong><span>Bemorlar mamnunligi</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div><span class="eyebrow">Bizning xizmatlar</span><h2>Qulay va ishonchli tibbiy yordam</h2></div>
+            <p>Har bir bemorga individual yondashuv va zamonaviy diagnostika.</p>
+          </div>
+          <div class="service-grid">
+            <article class="service-card"><div class="service-icon">♡</div><h3>Kardiologiya</h3><p>Yurak va qon-tomir tizimini chuqur diagnostika va davolash.</p></article>
+            <article class="service-card"><div class="service-icon">◆</div><h3>Pediatriya</h3><p>Bolalar salomatligi uchun xavfsiz va qulay xizmatlar.</p></article>
+            <article class="service-card"><div class="service-icon">+</div><h3>Terapiya</h3><p>Keng qamrovli tekshiruv va kasallikni oldini olish.</p></article>
+            <article class="service-card"><div class="service-icon">◉</div><h3>Diagnostika</h3><p>Ultratut va laboratoriya tahlillarida aniq natija.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section appointment-section" id="appointment">
+        <div class="container appointment-grid">
+          <div class="appointment-info">
+            <span class="eyebrow">Onlayn yozilish</span>
+            <h2>Qabulga oson va tez yoziling</h2>
+            <p>Kerakli ma’lumotlarni to‘ldiring — shifokor qabulini tasdiqlaymiz.</p>
+            <ul class="check-list">
+              <li>Tezkor ro‘yxatdan o‘tish</li>
+              <li>Shifokorni tanlash imkoniyati</li>
+              <li>Maslahat va bildirishnoma</li>
+            </ul>
+          </div>
+
+          <form class="appointment-form" id="appointmentForm">
+            <h3>Qabulga yozilish</h3>
+            <div class="form-grid">
+              <label>Ism-familiya<input type="text" name="fullName" placeholder="Ismingiz" required></label>
+              <label>Telefon raqam<input type="tel" name="phone" placeholder="Telefon raqamingiz" required></label>
+              <label>Bo‘lim<select name="department" id="departmentSelect" required><option value="">Bo‘limni tanlang</option></select></label>
+              <label>Shifokor<select name="doctorId" id="doctorSelect" required><option value="">Avval bo‘limni tanlang</option></select></label>
+              <label>Sanasi<input type="date" name="date" id="appointmentDate" required></label>
+              <label>Vaqti<select name="time" required><option value="">Vaqtni tanlang</option><option>09:00</option><option>10:00</option><option>11:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option></select></label>
+            </div>
+            <button class="btn btn-primary btn-full" type="submit">Yozilishni tasdiqlash</button>
+          </form>
+        </div>
+      </section>
+    </section>
+
+    <!-- Shifokor kirish va kabineti -->
+    <section class="view auth-view" id="doctor-loginView">
+      <div class="auth-card">
+        <button class="back-button" type="button" data-view="home">← Bosh sahifa</button>
+        <div class="auth-icon">⚕</div>
+        <h2>Shifokor kabineti</h2>
+        <p>Tizimga kirish uchun ma’lumotlarni kiriting.</p>
+        <form id="doctorLoginForm" class="auth-form">
+          <label>Email<input type="email" name="email" placeholder="Email" required></label>
+          <label>Parol<input type="password" name="password" placeholder="Password" required></label>
+          <button class="btn btn-primary btn-full" type="submit">Kirish</button>
+        </form>
+        <small class="demo-note">Demo: doktor@vodiymed.uz </small>
+      </div>
+    </section>
+
+    <section class="view dashboard-view" id="doctorDashboardView">
+      <aside class="sidebar">
+        <a class="brand sidebar-brand" href="#"><span class="brand-mark">VM</span><span><strong>Vodiy</strong> Med</span></a>
+        <nav class="side-nav">
+          <button class="active" type="button">◫ Qabul ro‘yxati</button>
+        </nav>
+        <button class="logout-button" type="button" data-action="logout">⏻ Chiqish</button>
+      </aside>
+      <div class="dashboard-main">
+        <div class="dashboard-header"><div><span class="eyebrow">Shifokor kabineti</span><h2 id="doctorWelcome">Xush kelibsiz</h2></div><button class="theme-toggle" data-theme-toggle type="button" aria-label="Tungi rejim"><span class="theme-sun">☀</span><span class="theme-knob"></span><span class="theme-moon">☾</span></button></div>
+        <div class="stats-grid"><article class="stat-card"><span>Bugungi qabullar</span><strong id="doctorTodayCount">0</strong></article><article class="stat-card"><span>Jami bemorlar</span><strong id="doctorTotalCount">0</strong></article></div>
+        <section class="table-card"><div class="table-heading"><h3>Mening bemorlarim</h3><span id="doctorAppointmentCount">0 ta qabul</span></div><div class="table-scroll"><table><thead><tr><th>Bemor</th><th>Telefon</th><th>Sana</th><th>Vaqt</th><th>Holat</th></tr></thead><tbody id="doctorAppointments"></tbody></table></div></section>
+      </div>
+    </section>
+
+    <!-- Egasi va Super Admin kirishi -->
+    <section class="view auth-view" id="admin-loginView">
+      <div class="auth-card">
+        <button class="back-button" type="button" data-view="home">← Bosh sahifa</button>
+        <div class="auth-icon admin">★</div>
+        <h2>Shifoxona egasi</h2>
+        <p>Boshqaruv paneliga kirish.</p>
+        <form id="adminLoginForm" class="auth-form">
+          <label>Login<input type="text" name="username" placeholder="Login" required></label>
+          <label>Parol<input type="password" name="password" placeholder="Password" required></label>
+          <button class="btn btn-primary btn-full" type="submit">Boshqaruv paneli</button>
+        </form>
+        <small class="demo-note">Demo:Admin</small>
+      </div>
+    </section>
+
+    <section class="view dashboard-view" id="adminDashboardView">
+      <aside class="sidebar">
+        <a class="brand sidebar-brand" href="#"><span class="brand-mark">VM</span><span><strong>Vodiy</strong> Med</span></a>
+        <nav class="side-nav"><button class="active" type="button" data-admin-tab="overview">◫ Umumiy ko‘rinish</button><button type="button" data-admin-tab="doctors">⚕ Shifokorlar</button><button type="button" data-admin-tab="appointments">▤ Qabullar</button></nav>
+        <button class="logout-button" type="button" data-action="logout">⏻ Chiqish</button>
+      </aside>
+      <div class="dashboard-main">
+        <div class="dashboard-header"><div><span class="eyebrow">Super Admin</span><h2>Xush kelibsiz, Boshqaruvchi</h2></div><button class="theme-toggle" data-theme-toggle type="button" aria-label="Tungi rejim"><span class="theme-sun">☀</span><span class="theme-knob"></span><span class="theme-moon">☾</span></button></div>
+
+        <div id="adminOverview" class="admin-panel">
+          <div class="stats-grid admin-stats">
+            <article class="stat-card"><span>Jami qabullar</span><strong id="totalAppointments">0</strong></article>
+            <article class="stat-card"><span>Bugungi bemorlar</span><strong id="todayAppointments">0</strong></article>
+            <article class="stat-card"><span>Shifokorlar</span><strong id="doctorCount">0</strong></article>
+          </div>
+          <section class="table-card"><div class="table-heading"><h3>So‘nggi qabullar</h3></div><div class="table-scroll"><table><thead><tr><th>Bemor</th><th>Bo‘lim</th><th>Shifokor</th><th>Sana</th><th>Vaqt</th></tr></thead><tbody id="recentAppointments"></tbody></table></div></section>
+        </div>
+
+        <div id="adminDoctors" class="admin-panel hidden">
+          <section class="table-card"><div class="table-heading"><h3>Shifokorlar ro‘yxati</h3><button class="btn btn-primary" id="addDoctorBtn" type="button">+ Shifokor qo‘shish</button></div><div class="table-scroll"><table><thead><tr><th>Shifokor</th><th>Bo‘lim</th><th>Email</th><th>Amal</th></tr></thead><tbody id="doctorTable"></tbody></table></div></section>
+        </div>
+
+        <div id="adminAppointments" class="admin-panel hidden">
+          <section class="table-card"><div class="table-heading"><h3>Barcha qabullar</h3></div><div class="table-scroll"><table><thead><tr><th>Bemor</th><th>Telefon</th><th>Shifokor</th><th>Sana</th><th>Vaqt</th><th>Holat</th></tr></thead><tbody id="allAppointments"></tbody></table></div></section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modallar -->
+  <div class="modal" id="doctorModal" role="dialog" aria-modal="true" aria-labelledby="doctorModalTitle">
+    <div class="modal-content">
+      <button class="modal-close" type="button" data-close-modal aria-label="Yopish">×</button>
+      <h3 id="doctorModalTitle">Yangi shifokor</h3>
+      <form id="doctorForm" class="auth-form">
+        <label>Ism-familiya<input type="text" name="name" required></label>
+        <label>Bo‘lim<select name="department" id="doctorDepartment" required></select></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Parol<input type="password" name="password" value="123456" required></label>
+        <button class="btn btn-primary btn-full" type="submit">Saqlash</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true">
+    <div class="modal-content small-modal">
+      <h3>Shifokorni o‘chirasizmi?</h3><p>Bu amalni qaytarib bo‘lmaydi.</p>
+      <div class="modal-actions"><button class="btn btn-outline" type="button" data-close-modal>Bekor qilish</button><button class="btn btn-danger" id="confirmDelete" type="button">O‘chirish</button></div>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/app.js?v=20261203"></script>
+</body>
+</html>
